@@ -1,5 +1,5 @@
 {
-    "mise_a_jour": "30/11/2026 à 20:58",
+    "mise_a_jour": "01/12/2026 à 19:15",
     "postes": [
         {
             "universite": "Université de Tlemcen",
@@ -56,6 +56,13 @@
             "postes": 3,
             "departement": "Département de la formation préparatoire",
             "date_limite": "10/12/2026"
+        },
+        {
+            "universite": "ecole supérieure de comptabilité et de finance de constantine",
+            "specialite": "Langue anglaise",
+            "postes": 2,
+            "departement": "Département de la Formation préparatoire",
+            "date_limite": "21/12/2026"
         },
         {
             "universite": "ecole nationale polytechnique",
