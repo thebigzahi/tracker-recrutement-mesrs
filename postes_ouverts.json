@@ -1,6 +1,41 @@
 {
-    "mise_a_jour": "12/12/2026 à 21:23",
+    "mise_a_jour": "13/12/2026 à 20:51",
     "postes": [
+        {
+            "universite": "université de tissemsilt",
+            "specialite": "Physique",
+            "postes": 2,
+            "departement": "Administration Centrale",
+            "date_limite": "31/12/2026"
+        },
+        {
+            "universite": "université de tissemsilt",
+            "specialite": "Informatique",
+            "postes": 1,
+            "departement": "Administration Centrale",
+            "date_limite": "31/12/2026"
+        },
+        {
+            "universite": "université de tissemsilt",
+            "specialite": "Electronique",
+            "postes": 1,
+            "departement": "Administration Centrale",
+            "date_limite": "31/12/2026"
+        },
+        {
+            "universite": "université de tissemsilt",
+            "specialite": "Sciences politiques",
+            "postes": 1,
+            "departement": "Administration Centrale",
+            "date_limite": "31/12/2026"
+        },
+        {
+            "universite": "université de tissemsilt",
+            "specialite": "Sciences sociales - sociologie",
+            "postes": 1,
+            "departement": "Administration Centrale",
+            "date_limite": "31/12/2026"
+        },
         {
             "universite": "université de sidi bel abbes",
             "specialite": "Sciences financières et comptabilité",
