@@ -1,5 +1,5 @@
 {
-    "mise_a_jour": "14/12/2026 à 16:08",
+    "mise_a_jour": "14/12/2026 à 17:08",
     "postes": [
         {
             "universite": "université de tissemsilt",
@@ -119,6 +119,97 @@
             "postes": 1,
             "departement": "Université Djillali Liabès de Sidi Bel Abbès",
             "date_limite": "28/12/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Mathématiques",
+            "postes": 1,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Sciences biologiques",
+            "postes": 1,
+            "departement": "Faculté des sciences de la nature et de la vie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Génie mécanique",
+            "postes": 1,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Langue anglaise",
+            "postes": 3,
+            "departement": "Faculté des lettres et des langues",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Travaux publics",
+            "postes": 1,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Sciences financières et comptabilité",
+            "postes": 1,
+            "departement": "Faculté des sciences économiques, commerciales et des sciences de gestion",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Automatique",
+            "postes": 2,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Droit",
+            "postes": 1,
+            "departement": "Faculté de droit",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Chimie",
+            "postes": 1,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Sciences humaines - sciences de l’information et de la communication",
+            "postes": 1,
+            "departement": "Faculté des sciences sociales et humaines",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Physique",
+            "postes": 2,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Informatique",
+            "postes": 3,
+            "departement": "Faculté des sciences et de la technologie",
+            "date_limite": "04/11/2026"
+        },
+        {
+            "universite": "université de relizane",
+            "specialite": "Sciences agronomiques",
+            "postes": 2,
+            "departement": "Faculté des sciences de la nature et de la vie",
+            "date_limite": "04/11/2026"
         },
         {
             "universite": "ecole supérieure de comptabilité et de finance de constantine",
