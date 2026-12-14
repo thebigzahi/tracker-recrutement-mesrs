@@ -1,5 +1,5 @@
 {
-    "mise_a_jour": "14/12/2026 à 17:08",
+    "mise_a_jour": "14/12/2026 à 18:08",
     "postes": [
         {
             "universite": "université de tissemsilt",
@@ -119,13 +119,6 @@
             "postes": 1,
             "departement": "Université Djillali Liabès de Sidi Bel Abbès",
             "date_limite": "28/12/2026"
-        },
-        {
-            "universite": "université de relizane",
-            "specialite": "Mathématiques",
-            "postes": 1,
-            "departement": "Faculté des sciences et de la technologie",
-            "date_limite": "04/11/2026"
         },
         {
             "universite": "université de relizane",
